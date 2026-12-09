@@ -103,8 +103,8 @@ python app.py
 - Visit **http://127.0.0.1:5000/ or corresponding port**
 - The SQLite database goodlife_schema.db is created automatically.
 
-
-
-
+## Contributors
+- [V Shreya](https://github.com/ShreyaVijaykumar)
+- [Shaik Arbaaz](https://github.com/ShaikArbaaz)
 
 
